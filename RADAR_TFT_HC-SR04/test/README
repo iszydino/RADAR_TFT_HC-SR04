@@ -1,0 +1,39 @@
+
+This directory is intended for PlatformIO Test Runner and project tests.
+
+Unit Testing is a software testing method by which individual units of
+source code, sets of one or more MCU program modules together with associated
+control data, usage procedures, and operating procedures, are tested to
+determine whether they are fit for use. Unit testing finds problems early
+in the development cycle.
+
+More information about PlatformIO Unit Testing:
+- https://docs.platformio.org/en/latest/advanced/unit-testing/index.html
+
+Thông tin thành viên :
+1) Nguyễn Tuấn Long - B23DCDT164 - 05
+2) Trần Văn Vinh - B23DCDT290 - 05
+3) Nguyễn Chí Hiếu - B23DCVT154 - 05
+4) Vũ Ngọc Tịnh - B23DCDT258 - 05
+
+Tên project: Radar mô phỏng bằng ESP32
+
+Mô tả:
+Project sử dụng ESP32 để điều khiển servo quay cảm biến HC-SR04, đo khoảng cách và hiển thị kết quả dạng radar trên màn hình TFT 1.8 inch.
+
+Phần cứng cần thiết:
+- ESP32 DevKit 
+- HC-SR04
+- Servo SG90
+- Màn hình TFT 1.8" 
+- Dây nối, breadboard ( nếu không có mạch ).
+
+Phần mềm:
+- VS Code + PlatformIO 
+- Thư viện: TFT_eSPI.h , ESP32Servo.h
+
+Cách chạy project:
+1. Kết nối phần cứng theo sơ đồ.
+2. Mở project bằng VS Code.
+3. Nạp code vào ESP32.
+4. Quan sát màn hình radar hiển thị khoảng cách vật thể theo góc quét.
